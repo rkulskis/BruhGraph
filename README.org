@@ -1,0 +1,14 @@
+#+TITLE: GNAI: GNAI is Not AI
+
+* Problem
+I want to practice using state-of-the-art AI frameworks without paying
+for an API key, downloading an LLM model, or using lots of
+compute/energy.
+
+* Solution
+GNAI is not AI, it's a simple python package which plugs into the
+LangGraph API such that you can configure a rulebook for the GNAI
+state machine, and it will follow that rulebook through execution. The
+code is simple.
+
+* Getting Started
